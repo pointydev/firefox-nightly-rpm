@@ -6,7 +6,7 @@
 %global             short_version 164.0a1
 
 Name:               firefox-nightly
-Version:            164.0a1^20261204071355
+Version:            164.0a1^20261204215948
 Release:            0%{?dist}
 Summary:            Firefox Nightly unstable Web browser
 
