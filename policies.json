@@ -1,10 +1,12 @@
-{ 
+{
     "policies": {
         "DisableAppUpdate": true,
+        "OverrideFirstRunPage": "https://copr.fedorainfracloud.org/coprs/pointy/firefox-nightly/",
+        "OverridePostUpdatePage": "https://copr.fedorainfracloud.org/coprs/pointy/firefox-nightly/",
         "SupportMenu": {
-            "Title": "firefox-nightly Copr by pointy",
+            "Title": "firefox-nightly Copr by pointy (DEPRECATED)",
             "URL": "https://copr.fedorainfracloud.org/coprs/pointy/firefox-nightly/"
         }
-    } 
+    }
 }
 
